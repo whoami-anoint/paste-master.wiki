@@ -19,5 +19,5 @@ For general questions and support, please contact the project maintainer at [twi
 
 We hope you have a great experience using Paste Master, and we look forward to seeing what you create with it!
 
-Best regards,
-Abishek Kafle
+### Best regards,
+_Abishek Kafle_

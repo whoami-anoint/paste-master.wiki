@@ -1,4 +1,4 @@
-Copyright (c) 2021 Your Name. Licensed under the MIT License. See the [LICENSE](https://github.com/whoami-anoint/paste-master/blob/main/LICENSE) file for details.
+Copyright (c) 2023 Abishek Kafle. Licensed under the MIT License. See the [LICENSE](https://github.com/whoami-anoint/paste-master/blob/main/LICENSE) file for details.
 
 Project maintained by [_Abishek Kafle_](https://github.com/whoami-anoint).
 

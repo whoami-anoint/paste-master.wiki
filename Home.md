@@ -23,10 +23,10 @@ To use Paste Master, simply run the script and follow the prompts. You will be a
 ```
 $ go run paste-master.go
 ```
-Enter your Pastebin API key: YOUR_API_KEY
-Enter the name of the file: my-file
-Enter the text to save to the file: This is the content of my file.
-File created successfully!
+* Enter your Pastebin API key: YOUR_API_KEY
+* Enter the name of the file: my-file
+* Enter the text to save to the file: This is the content of my file.
+* File created successfully!
 
 ### Contributing
 
